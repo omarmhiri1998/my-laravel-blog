@@ -1,58 +1,25 @@
-# BlogNest - Laravel Blog Site
+# My Laravel Blog
 
-BlogNest is a dynamic blog platform developed to share insights on various topics. It is created using Laravel 11. This project was initially based on a YouTube tutorial and has been enhanced with additional features to improve user experience and functionality. 
-
-## Table of Contents
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Usage](#usage)
-- [Screenshots](#screenshots)
+Ein modernes Blogsystem auf Basis von **Laravel 11** mit Benutzer-Authentifizierung, Beitragsverwaltung (CRUD), Bild-Upload und responsivem UI.
 
 ## Features
-- User Authentication (Login/Registration)
-- Create, Edit, Delete, and View Blog Posts
-- Pagination for blog posts
-- Responsive design using Bootstrap
-- Dynamic Hero Section
-- Navbar and Footer components
-- Image upload and display for blog posts
-- Additional UI enhancements for better user experience
+- Registrierung/Anmeldung (Auth)
+- Beiträge erstellen, bearbeiten, löschen (CRUD)
+- Bild-Upload & Medienanzeige (`storage:link`)
+- Öffentliche Listen-/Detailseiten
+- Responsives Layout (Bootstrap)
+- Einfache Branding/Style-Anpassung (CSS)
 
-## Technologies Used
-- Laravel (PHP framework)
-- Bootstrap (CSS framework)
-- MySQL (Database)
-- Blade (Laravel's templating engine)
+## Voraussetzungen
+- PHP 8.2+, Composer
+- MySQL (z. B. XAMPP) oder SQLite
+- Node.js (optional für eigene CSS/JS-Builds)
 
-## Key Features
-- Blog post management (create, edit, delete, view posts)
-- User role-based access (Admins can manage all users and posts)
-- Responsive, modern UI with Bootstrap 5
-- Real-time dashboard displaying user and post statistics
-
-## Usage
-- Visit the homepage at `http://localhost:8000`
-- Register a new user or login with an existing account.
-- Create, edit, or delete blog posts.
-- Navigate through the blog posts using pagination.
-
-## Screenshots
-- Home Page
-![BlogNest Screenshot](docs/screenshot1.png)
-- All Posts Page
-![BlogNest Screenshot](docs/screenshot2.png)
-- Manage Posts Page
-![BlogNest Screenshot](docs/screenshot3.png)
-- Add New Post
-![BlogNest Screenshot](docs/screenshot5.png)
-- Edit Post 
-![BlogNest Screenshot](docs/screenshot4.png)
-- Admin Dashboard
-![BlogNest Screenshot](docs/screenshot6.png)
-- Admin Manage Posts
-![BlogNest Screenshot](docs/screenshot7.png)
-- Admin Manage Users
-![BlogNest Screenshot](docs/screenshot8.png)
-
-
-Feel free to explore BlogNest and share your thoughts! 🌟
+## Lokale Installation
+```bash
+cp .env.example .env
+# .env anpassen (DB Zugangsdaten)
+php artisan key:generate
+php artisan migrate
+php artisan storage:link
+php artisan serve
